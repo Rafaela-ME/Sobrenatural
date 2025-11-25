@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <title>Sobrenatural</title>
+</head>
+<body>
+    <main>
+
+        <div class="passo ativo" id="passo-0">
+            <img src="cenario-passo0.png" alt="">
+            <p>Em uma noite enquanto você caminha, algo te chama atenção.
+               Uma porta com detalhes em madeira aparece. Curioso, você a abre
+               e sente algo te puxar. Você é levado para outra dimensão onde há
+               dois reinos. Duas portas surgem: uma vermelha e outra marrom.
+               Qual você escolhe?</p>
+
+            <button class="btn-proximo" data-proximo="1">Porta Vermelha</button>
+            <button class="btn-proximo" data-proximo="2">Porta Marrom</button>
+        </div>
+
+        <div class="passo" id="passo-1">
+            <img src="cenario-passo1.png" alt="">
+            <p>Você se assusta com uma figura pálida, com roupas de época e um olhar frio.
+               Ele te encara e estende a mão. Você o cumprimenta ou corre?</p>
+
+            <button class="btn-proximo" data-proximo="3">Cumprimenta</button>
+            <button class="btn-proximo" data-proximo="99">Corre</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+            <img src="cenario-passo3.png" alt="">
+            <p>Ao cumprimentar, você sente um toque frio. Com um sorriso, ele se apresenta:
+               “Me chame de Willian, doçura.” Você o responde ou foge?</p>
+
+            <button class="btn-proximo" data-proximo="7">Quem é você?</button>
+            <button class="btn-proximo" data-proximo="99">Corre</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <img src="cenario-passo7.png" alt="">
+            <p>“Alguém que você jamais vai esquecer.”
+               Ele aproxima o rosto do seu, coloca seu cabelo para trás e deixa seu pescoço exposto.
+               Você foge ou não?</p>
+
+            <button class="btn-proximo" data-proximo="99">Corre</button>
+            <button class="btn-proximo" data-proximo="10">Não</button>
+        </div>
+
+        <div class="passo" id="passo-10">
+             <img src="cenario-passo10.png" alt="">
+            <p>Delicadamente, ele morde seu pescoço e num susto você acorda.
+               Era apenas um sonho...</p>
+
+            <button class="btn-proximo" data-proximo="0">Fim</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <img src="cenario-passo2.png" alt="">
+            <p>Você se assusta com uma figura humana, usando apenas shorts,
+               com um olhar predador. Ele estende a mão.
+               Você cumprimenta ou corre?</p>
+
+            <button class="btn-proximo" data-proximo="5">Cumprimenta</button>
+            <button class="btn-proximo" data-proximo="99">Corre</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <img src="cenario-passo5.png" alt="">
+            <p>Com um aperto firme e uma aura assustadora, presas caninas surgem.
+               Você se assusta. “Me chame de Jackson, ovelinha.”
+               Você o responde ou foge?</p>
+
+            <button class="btn-proximo" data-proximo="8">Quem é você?</button>
+            <button class="btn-proximo" data-proximo="99">Corre</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <img src="cenario-passo8.png" alt="">
+            <p>“Eu sou o lobo mal, me diz você, chapeuzinho...”
+               Então ele se transforma em lobisomem, ergue sua cabeça com os dedos
+               e te encara. Você foge ou não?</p>
+
+            <button class="btn-proximo" data-proximo="99">Corre</button>
+            <button class="btn-proximo" data-proximo="13">Não</button>
+        </div>
+
+        <div class="passo" id="passo-13">
+            <img src="cenario-passo13.png" alt="">
+            <p>Delicadamente, ele passa suas garras pela sua mandíbula e,
+               num susto, você acorda. Era apenas um sonho.</p>
+
+            <button class="btn-proximo" data-proximo="0">Fim</button>
+        </div>
+
+
+        <div class="passo" id="passo-99">
+             <img src="cenario-passo99.png" alt="">
+            <p>Ao fugir, ele vai atrás de você com suas garras e faz um corte no seu pescoço.
+               <strong>Game Over</strong>.  
+               Recomeçar?</p>
+
+            <button class="btn-proximo" data-proximo="0">Sim</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
